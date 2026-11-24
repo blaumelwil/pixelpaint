@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Qt / application
+.qmake.stash
+
+# Local state: window size, regenerated from defaults on first run
+config.ini
+
+# Working documents (see 01-test.ppaint locally)
+*.ppaint
+
+# Draft icon artwork, superseded by pixelpaint/assets/icons/
+NewIcons/
+
+# Editors / OS
+.DS_Store
